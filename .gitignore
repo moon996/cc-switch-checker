@@ -17,6 +17,9 @@ debug-*.mjs
 # 手动录入的中转站列表（含真实密钥，仅本地）
 stations.json
 
+# 本机快捷方式（含绝对路径，仅本地）
+*.lnk
+
 # 系统 / 编辑器
 .DS_Store
 Thumbs.db
