@@ -1,0 +1,21 @@
+{
+  "name": "relay-check",
+  "version": "1.0.0",
+  "description": "一键检测 AI 中转站对 Claude / Codex 的真实可用性",
+  "type": "module",
+  "bin": {
+    "relay-check": "src/index.js"
+  },
+  "scripts": {
+    "start": "node src/index.js",
+    "check": "node src/index.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "author": "Jinglei Zhang",
+  "dependencies": {
+    "sql.js": "^1.11.0"
+  },
+  "license": "MIT"
+}

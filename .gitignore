@@ -1,0 +1,25 @@
+# 依赖
+node_modules/
+
+# cc-switch 数据库副本 / 各类数据库文件（可能含真实密钥，严禁提交）
+*.db
+*.sqlite
+*.sqlite-shm
+*.sqlite-wal
+
+# 临时文件 / 调试脚本 / 日志
+*.tmp
+*.log
+*.jsonl
+_dbcopy*
+debug-*.mjs
+
+# 手动录入的中转站列表（含真实密钥，仅本地）
+stations.json
+
+# 系统 / 编辑器
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.local

@@ -1,0 +1,25 @@
+[
+  {
+    "name": "示例站点A-两者都支持",
+    "baseUrl": "https://api.example.com",
+    "apiKey": "sk-your-key-here",
+    "types": ["claude", "codex"],
+    "wireApi": "responses",
+    "claudeModel": "claude-3-5-haiku-20241022",
+    "codexModel": "gpt-4o-mini"
+  },
+  {
+    "name": "示例站点B-仅Claude",
+    "baseUrl": "https://claude.example.com/anthropic",
+    "apiKey": "sk-your-claude-key",
+    "types": ["claude"]
+  },
+  {
+    "name": "示例站点C-仅Codex-chat协议",
+    "baseUrl": "https://codex.example.com/v1",
+    "apiKey": "sk-your-codex-key",
+    "types": ["codex"],
+    "wireApi": "chat",
+    "codexModel": "gpt-4o-mini"
+  }
+]

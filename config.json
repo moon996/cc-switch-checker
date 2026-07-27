@@ -1,0 +1,12 @@
+{
+  "source": "all",
+  "timeout": 60000,
+  "concurrency": 8,
+  "claudeOnly": false,
+  "codexOnly": false,
+  "claudeModel": "",
+  "codexModel": "",
+  "db": "",
+  "json": false,
+  "ignore": ["api.modelverse.cn"]
+}
